@@ -1,0 +1,45 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#0c0c0c"><title>Студия веб-дизайна Pagenyx</title>
+<meta name="description" content="Запускаем сайты под ключ за 3 дня. Помогаем вашему бизнесу заявить о себе в сети и привлекать новых клиентов.">
+<link rel="canonical" href="./"><meta property="og:url" content="/">
+<meta property="og:type" content="website"><meta property="og:locale" content="ru_RU"><meta property="og:site_name" content="Pagenyx">
+<meta property="og:title" content="Студия веб-дизайна Pagenyx"><meta property="og:description" content="Запускаем сайты под ключ за 3 дня. Помогаем вашему бизнесу заявить о себе в сети и привлекать новых клиентов.">
+<meta property="og:image" content="./pagenyx-preview.png"><meta property="og:image:type" content="image/png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Студия веб-дизайна Pagenyx. Запускаем сайты под ключ за 3 дня. Помогаем вашему бизнесу заявить о себе в сети и привлекать новых клиентов.">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Студия веб-дизайна Pagenyx"><meta name="twitter:description" content="Запускаем сайты под ключ за 3 дня. Помогаем вашему бизнесу заявить о себе в сети и привлекать новых клиентов."><meta name="twitter:image" content="./pagenyx-preview.png"><meta name="twitter:image:alt" content="Студия веб-дизайна Pagenyx. Запускаем сайты под ключ за 3 дня. Помогаем вашему бизнесу заявить о себе в сети и привлекать новых клиентов.">
+<link rel="icon" href="./favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="32x32" href="./favicon-32.png"><link rel="icon" type="image/svg+xml" href="./favicon.svg"><link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png">
+<style>
+#intro{position:fixed;inset:0;z-index:10000;display:grid;place-items:center;padding:24px;background:radial-gradient(ellipse at 50% 47%,#26211a 0,#111110 38%,#0c0c0c 72%);color:#efece5;font:13px/1.45 ui-monospace,monospace}
+#intro::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.15;background-image:linear-gradient(#8c7d6429 1px,transparent 1px),linear-gradient(90deg,#8c7d6429 1px,transparent 1px);background-size:48px 48px}
+.introPanel{position:relative;width:min(410px,100%);padding:clamp(24px,6vw,44px);border:1px solid #665c48;background:#171614;box-shadow:0 18px 85px #0007}
+.introPanel::before,.introPanel::after{content:"";position:absolute;width:14px;height:14px;border-color:#edc47f;border-style:solid}.introPanel::before{inset:-1px auto auto -1px;border-width:2px 0 0 2px}.introPanel::after{inset:auto -1px -1px auto;border-width:0 2px 2px 0}
+.introLogo{display:block;width:83%;max-width:270px;margin:8px auto 38px}.introLine{display:flex;align-items:center;justify-content:space-between;gap:8px;letter-spacing:.06em}.introLine output{color:#ffcf80;font-variant-numeric:tabular-nums}
+.introMeter{height:9px;margin-top:10px;background:#39352e;position:relative;overflow:hidden}.introMeter i{display:block;height:100%;background:linear-gradient(90deg,#c3924c,#ffcf80);transform:scaleX(0);transform-origin:left}.introMeter::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(to right,transparent 0 calc(5% - 2px),#171614 calc(5% - 2px) 5%)}#introSkip{display:block;min-height:44px;margin:16px auto -12px;padding:6px 12px;background:transparent;border:0;color:#d7d0c4;font:inherit;cursor:pointer}#introSkip:focus-visible{outline:2px solid #ffcf80}html:has(#intro){overflow:hidden}
+.introLogo{display:flex;align-items:center;justify-content:center;gap:6px;color:#f4f3ec;font:700 clamp(34px,6vw,50px)/1 Arial,sans-serif;letter-spacing:-.06em}.introLogo img{width:1.16em}</style>  <script type="module" crossorigin src="./assets/index-D5MlWWew.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-Dn5S0Q1I.css">
+</head><body><div id="intro" role="region" aria-label="Вход в студию Pagenyx"><div class="introPanel"><div class="introLogo" aria-label="Pagenyx"><img src="./favicon.svg" alt="">Pagenyx</div><div class="introLine"><span>Загрузка студии</span><output aria-hidden="true" id="introCount">0%</output></div><div class="introMeter" aria-hidden="true"><i id="introFill"></i></div><button id="introSkip" type="button">Пропустить →</button></div></div><div id="root" inert></div>
+<script>
+(()=>{
+ const intro=document.getElementById('intro'),root=document.getElementById('root'),skip=document.getElementById('introSkip');
+ const count=document.getElementById('introCount'),fill=document.getElementById('introFill');
+ const start=performance.now(),duration=1550;
+ let frame=0,done=false;
+ function finish(){
+  if(done)return;
+  done=true;cancelAnimationFrame(frame);clearTimeout(guard);observer.disconnect();
+  document.removeEventListener('keydown',escape);
+  const focusSite=document.activeElement===skip;
+  intro.remove();root.removeAttribute('inert');
+  if(focusSite)root.querySelector('a')?.focus({preventScroll:true});
+ }
+ function escape(e){if(e.key==='Escape')finish()}
+ const observer=new MutationObserver(()=>{if(matchMedia('(prefers-reduced-motion: reduce)').matches&&root.firstElementChild)finish()});
+ observer.observe(root,{childList:true});
+ const guard=setTimeout(finish,3500);
+ function step(now){
+  const t=Math.min(1,(now-start)/duration),ready=!!root.firstElementChild;
+  const value=Math.min(ready?100:94,Math.max(0,Math.floor(100*(1-Math.pow(1-t,1.6)))));
+  count.textContent=value+'%';fill.style.transform='scaleX('+value/100+')';
+  if(t===1&&ready){setTimeout(finish,100);return}frame=requestAnimationFrame(step)
+ }
+ skip.onclick=finish;document.addEventListener('keydown',escape);frame=requestAnimationFrame(step)
+})();
+</script></body></html>
